@@ -1,0 +1,2 @@
+npx expo install package_name
+npx expo start
